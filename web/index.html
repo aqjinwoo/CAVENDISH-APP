@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cavendish — Measure</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B1C1E'/%3E%3Cpath d='M9 8c1 9 6 15 15 16' fill='none' stroke='%23E8C547' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<!--
+  Built file. The source is in web/ (Svelte 5 + Vite); rebuild with
+  `npm run build` there (see SETUP.md). Everything is inlined: nothing is
+  fetched from the internet, so the app runs with Wi-Fi off.
+-->
+<script>
+/* Theme before first paint: light by default, dark if chosen before on this
+   computer. Storage may be blocked; then it simply stays light. */
+(function(){ var t = "light";
+  try { if (localStorage.getItem("cavendish.theme") === "dark") t = "dark"; } catch (e) {}
+  document.documentElement.setAttribute("data-theme", t); })();
+</script>
+</head>
+<body>
+<div id="app"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

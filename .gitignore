@@ -1,0 +1,14 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend build dependencies & intermediate dist (index.html is committed ready-to-run)
+web/node_modules/
+web/dist/
+
+# Local runtime saved readings (created automatically on first Measure)
+readings/
+readings.csv
+readings.csv.tmp

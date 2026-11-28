@@ -1,0 +1,59 @@
+/* Design tokens. "Lab instrument": neutral greys, hairline borders, no shadows,
+   gradients, blur or glow. The four stage colours are the only strong colours.
+   They were checked with a colour-vision simulator (see app.py ACCENT); fills
+   use CFG.colours from the server, text uses the darker theme-aware --t-* set. */
+:root {
+  --font: "Plex Sans", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --mono: "Plex Mono", "Cascadia Mono", Consolas, monospace;
+
+  --r-sm: 4px;   /* controls */
+  --r-md: 6px;   /* panels */
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #F5F5F3;
+  --surface: #FFFFFF;
+  --sunken: #F0F0ED;
+  --line: #E0E0DB;
+  --line-strong: #C8C8C2;
+  --ink: #1B1C1E;
+  --ink-2: #44464A;
+  --muted: #6B6D72;
+  --hover: #F0F0ED;
+  --accent: #2C5A85;          /* focus rings and links only */
+  --btn: #1B1C1E;             /* primary button */
+  --btn-ink: #FFFFFF;
+  --btn-hover: #34363A;
+  --ok: #2E7D46;
+  --caution: #8A5A00;
+  --danger: #B03447;
+  --video: #0E0F10;
+
+  --t-unripe: #2E7D46; --t-ripe: #806300; --t-overripe: #A65A0E; --t-spoilage: #B03447;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111213;
+  --surface: #18191B;
+  --sunken: #141516;
+  --line: #2A2C2F;
+  --line-strong: #3A3D41;
+  --ink: #ECEDEE;
+  --ink-2: #C3C5C8;
+  --muted: #8D9095;
+  --hover: #222427;
+  --accent: #8DB4DA;
+  --btn: #ECEDEE;
+  --btn-ink: #111213;
+  --btn-hover: #D3D5D8;
+  --ok: #6CC48A;
+  --caution: #E2B85A;
+  --danger: #FF9AA8;
+  --video: #0A0B0C;
+
+  --t-unripe: #5DB37A; --t-ripe: #E8C547; --t-overripe: #DB9A4E; --t-spoilage: #E5788A;
+}

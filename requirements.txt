@@ -1,0 +1,16 @@
+# Cavendish Predictor - offline desktop app
+# Install with:  pip install -r requirements.txt
+#
+# torch/torchvision are large (~2 GB). On a laptop with no NVIDIA GPU the
+# CPU-only build is much smaller and is all this app needs:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.1
+fastapi>=0.110        # the web page (RUN.bat) - tested with 0.162
+uvicorn>=0.29        # serves it on 127.0.0.1 - tested with 0.54
+gradio>=4.0          # the backup page (RUN_GRADIO.bat) only
+opencv-python>=4.8
+pillow>=9.0
+numpy>=1.24
